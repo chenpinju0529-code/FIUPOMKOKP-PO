@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fdf9f4",
+                    "primary": "#84010d",
+                    "on-background": "#1c1c19",
+                    "on-tertiary-fixed": "#141f00",
+                    "on-surface-variant": "#59413e",
+                    "inverse-primary": "#ffb3ac",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e6e2dd",
+                    "secondary-fixed-dim": "#ffb782",
+                    "on-secondary-fixed": "#301400",
+                    "tertiary": "#33450d",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#900d14",
+                    "surface-container-high": "#ebe8e3",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffdcc5",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "surface-container-low": "#f7f3ee",
+                    "surface-dim": "#ddd9d5",
+                    "background": "#fdf9f4",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#b8cf88",
+                    "outline": "#8d706d",
+                    "on-secondary-fixed-variant": "#703800",
+                    "surface-container-highest": "#e6e2dd",
+                    "surface-container": "#f1ede8",
+                    "surface-tint": "#b22a28",
+                    "on-surface": "#1c1c19",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#e1bebb",
+                    "on-tertiary-fixed-variant": "#3b4d14",
+                    "secondary-container": "#fd9844",
+                    "inverse-surface": "#31302d",
+                    "surface-bright": "#fdf9f4",
+                    "on-tertiary-container": "#bed58e",
+                    "on-primary-fixed": "#410003",
+                    "secondary": "#934b00",
+                    "tertiary-fixed": "#d4eca2",
+                    "primary-container": "#a62121",
+                    "tertiary-container": "#4a5d23",
+                    "primary-fixed": "#ffdad6",
+                    "on-primary-container": "#ffbbb4",
+                    "on-secondary-container": "#6b3500",
+                    "inverse-on-surface": "#f4f0eb",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "stack-lg": "32px",
+                    "gutter": "16px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-padding": "24px"
+            },
+            "fontFamily": {
+                    "label-md": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "headline-lg": ["Noto Serif"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .rice-paper {
+            background-color: #fdf9f4;
+            background-image: radial-gradient(#e0d7c8 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+        .bamboo-divider {
+            background-image: linear-gradient(90deg, #33450d 25%, transparent 25%, transparent 50%, #33450d 50%, #33450d 75%, transparent 75%, transparent 100%);
+            background-size: 4px 1px;
+            height: 1px;
+            width: 100%;
+        }
+        .floral-watermark {
+            opacity: 0.03;
+            pointer-events: none;
+            position: absolute;
+            bottom: -10px;
+            right: -10px;
+            font-size: 80px;
+            color: #84010d;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="rice-paper text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-stone-50/90 dark:bg-stone-950/90 backdrop-blur-md border-b border-stone-200 dark:border-stone-800 shadow-sm shadow-red-900/5">
+<div class="flex items-center gap-4">
+<button class="p-2 text-red-800 dark:text-red-500 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a href="index.html.html">
+<h1 class="font-serif text-2xl font-black text-red-800 dark:text-red-500">竹北客家</h1>
+</a>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="用戶頭像" data-alt="close-up portrait of a friendly man with a warm smile, professional lighting, soft studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd7pG95AM7cCbpy5juPZH-F0tKoWc374lIvb9QPMzn1zwejHoqQJtmE3_9v_0wlrYqD6JbV_Ul28Oz2_E64HzANJa4GdLrama5TOaW8dbgEprysK-XpFt_RiXAZ4OC17eA3d2ib2HPmd_4e6qMEaBU0dZIbMbVHJUarUQLl81sw5NWNe-J83gnhAckVGlzXeozvtPq_JrcmAV2khbRufyxk2998ojVyTv5xJ-DZh73jTyRyTsLlln_jQ49JmEmkxOogej3VoI8k42d"/>
+</div>
+</div>
+</header>
+<main class="pt-16">
+<!-- Map Section -->
+<section class="relative w-full h-[400px] md:h-[500px] overflow-hidden bg-surface-container">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[0.2] sepia-[0.1]" data-alt="stylized architectural city map of Zhubei Taiwan with subtle earthy tones and elegant cinnabar red location markers" data-location="Zhubei, Taiwan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBetIIWqmLDWNEZ2Ms3FmCMsN4jHYiiJpHGdDEtwg90YSAdt_mTik4hdPkrFAC_RSa7HXti2yyYRo2hNBEeDSOfeSQzihjW4MyLv9koJIvJ7WqjLeRZvXYEw4Tbol501mq-nE5RKRZR-hdfL7B-9YpFoqP5u8jQWlU3hvT0DiS-vgcIdwOXj1HML_esCNKkhFMIgLlctjNGMjW1N5lhdgDagKALX544pCLogLV7Us6HeWS3IbxTqIGCV9QMMHRzteeOZPLsANWGCHIR"/>
+<!-- Interactive Overlay Elements (Simulated Pins) -->
+<div class="absolute top-1/3 left-1/4 group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<div class="bg-primary px-3 py-1 rounded-full text-white font-label-md text-label-sm shadow-lg mb-1 whitespace-nowrap">阿美姐小吃</div>
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<div class="absolute top-1/2 left-2/3 group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<div class="bg-primary px-3 py-1 rounded-full text-white font-label-md text-label-sm shadow-lg mb-1 whitespace-nowrap">一勺味</div>
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<div class="absolute bottom-1/4 left-1/2 group cursor-pointer">
+<div class="relative flex flex-col items-center">
+<div class="bg-primary-container px-3 py-1 rounded-full text-white font-label-md text-label-sm shadow-lg mb-1 whitespace-nowrap">客家茶館</div>
+<span class="material-symbols-outlined text-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<!-- Search Bar Floating -->
+<div class="absolute top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-xl z-10">
+<div class="relative flex items-center bg-surface/95 backdrop-blur-md rounded-full px-6 py-3 shadow-xl border border-outline-variant">
+<span class="material-symbols-outlined text-outline mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-body-md text-on-surface placeholder-on-surface-variant" placeholder="搜尋在地客家風味..." type="text"/>
+<span class="material-symbols-outlined text-primary ml-2">tune</span>
+</div>
+</div>
+</section>
+<!-- Category Chips -->
+<div class="flex gap-3 px-6 py-8 overflow-x-auto no-scrollbar scroll-smooth">
+<button class="flex-none bg-primary text-on-primary px-5 py-2 rounded-full font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">restaurant</span> 全部地點
+            </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">local_cafe</span> 擂茶
+            </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">bakery_dining</span> 柿餅
+            </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">ramen_dining</span> 粄條
+            </button>
+<button class="flex-none bg-surface-container-high text-on-surface-variant px-5 py-2 rounded-full font-label-md text-label-md flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">liquor</span> 米酒
+            </button>
+</div>
+<!-- Featured Section -->
+<section class="px-6 space-y-8">
+<div class="flex items-end justify-between">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">熱門推薦</h2>
+<p class="font-body-md text-on-surface-variant">竹北嚴選文化廚房</p>
+</div>
+<a class="font-label-md text-primary flex items-center gap-1 border-b border-primary/20 pb-1" href="#">
+                    查看全部 <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-surface rounded-xl overflow-hidden border border-stone-200 shadow-sm transition-all duration-300 hover:shadow-red-900/10 hover:shadow-md relative">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="authentic Hakka stir-fried dish with green chives, shredded pork, and dried squid served in a traditional ceramic plate with steam rising" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmXZTwSvFbjtmcikIXX9RaCfiQC75EpwoXUE7TNauYc6tpNwiIR70n2angOZ_nP1zcvntaGDQ5xuAE7thNC1NRrRCvr7nakajQa2ez1PqnMieXwJmpD6abH2LtQHK5MYkPYGR4kS6oFJ7G-lkIrbXc7Hn9zj2Qlux7uILNZ5rLh8aWrlTXzSMS3YVR983L68DSBpficYGUob6WZc1T2FkntXmQ-S9jy9E-i6e5tVPslpSifd1gyYgrptYH6r6qqJ-1IQ6yUYV4XFA5"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-white px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm">
+                            新客家料理
+                        </div>
+<button class="absolute top-4 right-4 bg-white/80 p-2 rounded-full text-primary backdrop-blur-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<div class="p-5 relative">
+<span class="material-symbols-outlined floral-watermark">local_florist</span>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">阿美姐小吃店</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.8</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-4 line-clamp-2">以獨特的「鑊氣」與傳統豆豉風味聞名，自1982年以來便是深耕在地的老店。</p>
+<div class="bamboo-divider mb-4"></div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">distance</span> 1.2 公里</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">payments</span> $$</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface rounded-xl overflow-hidden border border-stone-200 shadow-sm transition-all duration-300 hover:shadow-red-900/10 hover:shadow-md relative">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close-up of traditional Hakka salt-baked chicken with golden crispy skin, sliced and garnished with ginger and scallions on a rustic wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLTS8H8r8-cFsh4FVxw_IkUuvk3GlUJs_-W7wIYDREqlBNs388yj6ogMWJ4igkpA4L9LXO7lNcsNayR7PiZ3tkVgMIuqDlEQwI4N-5FTnXGshMDV6npmOstKTRyKNHFoBA0Vfw-5sYdTxXRBEPl22R_Ir2mCkkPNfGHz7-2o0jQqIiPUGr7shREz7YIGaaWSCQvRMVwKYKd144ocSdCkpR-vpQdo5N5tU_ltsJuIW1R0gZF9n7nDO9uFuLpD9FzJx4J2180A_ZEqGx"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-white px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm">
+                            新客家料理
+                        </div>
+<button class="absolute top-4 right-4 bg-white/80 p-2 rounded-full text-primary backdrop-blur-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<div class="p-5 relative">
+<span class="material-symbols-outlined floral-watermark">local_florist</span>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">一勺味</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.9</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-4 line-clamp-2">以現代手法重新詮釋經典山區食材，招牌必點柿餅燉雞湯。</p>
+<div class="bamboo-divider mb-4"></div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">distance</span> 0.8 公里</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">payments</span> $$$</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface rounded-xl overflow-hidden border border-stone-200 shadow-sm transition-all duration-300 hover:shadow-red-900/10 hover:shadow-md relative">
+<div class="h-48 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="steaming bowls of Leicha tea with colorful side dishes of roasted peanuts, sesame seeds, and herbs in a serene traditional tea house setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCJNt94PMA7UDQO2wCF7y_H4rnMZ3YAgD-vlNrVtOQ3ZJ5TYDVCERFFhipWzr0SrCQacDj1EKeQHz7MPP58BO9tZwQH8_A96Xj0pTISWxLe5pxvDWkrToFUoHa8gYV1ExHoMh7Gcv_lYMkhKDDuXEf1TOHrkMIbFZ7ONBG-4BfMkrwyAv-5ICLziCbeo5ebWB8Qgff7BlD9gk5g6kieU_ZvdeTJzNBXT5pSqxXb7DFsOnSY3snYOKriDY_xUZ0_RTJDEqQlSnoC4sr"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-white px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-sm">
+                            文化瑰寶
+                        </div>
+<button class="absolute top-4 right-4 bg-white/80 p-2 rounded-full text-primary backdrop-blur-sm active:scale-90 transition-transform">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+<div class="p-5 relative">
+<span class="material-symbols-outlined floral-watermark">local_florist</span>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">竹韻擂茶館</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.7</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-4 line-clamp-2">正宗擂茶體驗，採用祖傳秘方與優質在地茶葉，讓您親手研磨文化韻味。</p>
+<div class="bamboo-divider mb-4"></div>
+<div class="flex justify-between items-center text-label-sm font-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">distance</span> 2.4 公里</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">payments</span> $$</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Cultural Spotlight (Bento Grid Style) -->
+<section class="px-6 mt-16 space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">文化故事</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 h-auto md:h-[400px]">
+<div class="md:col-span-2 relative rounded-2xl overflow-hidden group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="landscape view of sun-drying persimmons on traditional bamboo racks in a rural Hsinchu village, vibrant orange fruits against blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5w1at0SM-xwgnvg2S4SYGSyHK_FAeCp-h8_l6fLrHr-d19MqC1qt42cXdnZQon0a5dgKOaGry1OT17AB7vxcJMACYUMeiNaocM7K22Vctf89SILrwSfodVlj8DBnNosVIMTg_mdEZyMyIlxSGHDfEPHdJ82ctC4Hnk_C1eiiPT1-1g1kTXw2L0XVdNbmVv3bsAb6dKdYPJRg1iCrdgw1z3Be8NICIpbsDl7AKcmO0zpE93iqU-Kr9pHPLN_Dr4IKbcSChLzwyUih1"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white max-w-lg">
+<span class="font-label-sm text-label-sm text-white/70 uppercase tracking-widest">季節傳統</span>
+<h3 class="font-headline-md text-headline-md mt-2">柿餅的黃金豐收季</h3>
+<p class="font-body-md text-white/80 mt-2">探訪東北季風如何造就完美的「乾甜」風味。</p>
+</div>
+</div>
+<div class="bg-primary-container p-8 rounded-2xl flex flex-col justify-center relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-white/40 text-5xl mb-4">cooking</span>
+<h3 class="font-headline-md text-headline-md text-white mb-4">客家桔醬秘方</h3>
+<p class="font-body-md text-on-primary-container mb-6">學習將酸桔發酵成經典「黃金沾醬」的藝術。</p>
+<button class="bg-white text-primary px-6 py-2 rounded-full font-label-md hover:bg-stone-100 transition-colors">開始料理</button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-8 -right-8 text-[160px] text-white/5 rotate-12">restaurant_menu</span>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="mt-24 w-full flex flex-col md:flex-row justify-between items-center px-8 py-12 gap-6 bg-stone-100 dark:bg-stone-900 border-t-2 border-stone-200 dark:border-stone-800 border-dashed">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-serif font-bold text-red-800 dark:text-red-500 text-xl">竹北客家</span>
+<p class="font-serif text-sm leading-relaxed text-stone-500 dark:text-stone-400">© 2024 竹北客家遺產。傳承與創新。</p>
+</div>
+<div class="flex gap-8">
+<a class="font-serif text-sm text-stone-500 dark:text-stone-400 hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">關於我們</a>
+<a class="font-serif text-sm text-stone-500 dark:text-stone-400 hover:text-red-800 dark:hover:text-red-400 transition-colors" href="002.html">文化部落格</a>
+<a class="font-serif text-sm text-stone-500 dark:text-stone-400 hover:text-red-800 dark:hover:text-red-400 transition-colors" href="#">聯繫支援</a>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe h-20 bg-stone-50 dark:bg-stone-950 rounded-t-xl border-t border-stone-200 dark:border-stone-800 shadow-[0_-4px_12px_rgba(166,33,33,0.05)]">
+<a class="flex flex-col items-center justify-center text-red-800 dark:text-red-400 bg-red-50 dark:bg-red-900/20 rounded-xl px-4 py-1 transition-all duration-300 ease-out" href="code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-serif text-[11px] font-medium">探索</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 hover:text-red-700 dark:hover:text-red-300 transition-all duration-300 ease-out" href="code.html">
+<span class="material-symbols-outlined">map</span>
+<span class="font-serif text-[11px] font-medium">地圖</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 hover:text-red-700 dark:hover:text-red-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="font-serif text-[11px] font-medium">收藏</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-500 hover:text-red-700 dark:hover:text-red-300 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-serif text-[11px] font-medium">個人檔案</span>
+</a>
+</nav>
+<!-- Contextual FAB -->
+<button class="fixed right-6 bottom-24 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined">add_location_alt</span>
+</button>
+</body></html>
